@@ -12,7 +12,7 @@
 
 </div>
 
----
+
 
 ## 👋 About Me
 
@@ -23,7 +23,7 @@ Hi, I'm **Yana** — a Master's student in **Structural Engineering** at **China
 - 🛠️ **Building:** Practical open-source tools for academic writing, document version control, and research onboarding
 - 👯 **Collaborating on:** Concrete materials, intelligent construction, and research productivity tools
 
----
+
 
 ## 🚀 Featured Projects
 
@@ -35,7 +35,7 @@ Hi, I'm **Yana** — a Master's student in **Structural Engineering** at **China
 | **[Research-Diary-Template](https://github.com/QTH1225/Research-Diary-Template)**<br>![Stars](https://img.shields.io/github/stars/QTH1225/Research-Diary-Template?style=flat-square&color=f59e0b) | Year/Month/Week structured LaTeX research diary template built on `ctexart`, combining smooth Chinese writing with international academic typography and auto-generated TOC. | `LaTeX` `TeX` |
 | **[CVBlog](https://github.com/QTH1225/CVBlog)**<br>![Stars](https://img.shields.io/github/stars/QTH1225/CVBlog?style=flat-square&color=f59e0b) | Zero-framework static personal blog & résumé homepage with direct Markdown editing, bundled Charter fonts, build-time KaTeX math rendering, and clean print/mobile layouts. | `Node.js` `JavaScript` · [Live Demo](https://my-cvblog.netlify.app/) |
 
----
+
 
 ## 🧰 Tech Stack & Tooling
 
@@ -51,7 +51,7 @@ Hi, I'm **Yana** — a Master's student in **Structural Engineering** at **China
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
 
----
+
 
 ## 📝 Latest Blog Posts
 
@@ -65,7 +65,7 @@ Notes on engineering, research workflows, and open-source tools at [tianhao.blog
 - [剪力墙布置要求](https://tianhao.blog/02research/shear-wall-layout)
 <!-- BLOG-POST-LIST:END -->
 
----
+
 
 ## 📊 GitHub Activity & Stats
 
