@@ -10,6 +10,10 @@
   <a href="mailto:1340356343@qq.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
+<p>
+  <img src="https://img.shields.io/github/stars/QTH1225?style=for-the-badge&logo=github&color=f59e0b" alt="Total GitHub Stars" />
+</p>
+
 </div>
 
 
@@ -29,11 +33,11 @@ Hi, I'm **Yana** — a Master's student in **Structural Engineering** at **China
 
 | Project | Highlights | Tech & Links |
 | :--- | :--- | :--- |
-| **[LaTeX-in-ICM-MCM](https://github.com/QTH1225/LaTeX-in-ICM-MCM)** <br> ![Stars](https://img.shields.io/github/stars/QTH1225/LaTeX-in-ICM-MCM?style=flat-square&color=f59e0b) | Comprehensive, contest-ready LaTeX template for MCM/ICM based on EasyMCM, featuring Python/MATLAB code boxes, AI report templates, memos, and curated modeling resources. | `LaTeX` `TeX` |
-| **[WordGit](https://github.com/QTH1225/WordGit)**<br>![Stars](https://img.shields.io/github/stars/QTH1225/WordGit?style=flat-square&color=f59e0b) | *"Git your Word"* — Desktop add-in for Microsoft Word and WPS Writer bringing Git version control, visual commit graphs, tracked-changes review merging, and GitHub/Gitee sync to `.docx` manuscripts. | `Rust` `C#` · [Docs](https://qth1225.github.io/WordGit/) |
-| **[Research-guide](https://github.com/QTH1225/Research-guide)**<br>![Stars](https://img.shields.io/github/stars/QTH1225/Research-guide?style=flat-square&color=f59e0b) | Staged Chinese research onboarding handbook (6 stages, 35 chapters) for undergrads & new grad students covering WSL2/Linux, Git/Docker, Zotero/Obsidian, LaTeX/Typst/Word, paper writing & plotting. | `VitePress` `TypeScript` · [Read Online](https://qth1225.github.io/Research-guide/) |
-| **[Research-Diary-Template](https://github.com/QTH1225/Research-Diary-Template)**<br>![Stars](https://img.shields.io/github/stars/QTH1225/Research-Diary-Template?style=flat-square&color=f59e0b) | Year/Month/Week structured LaTeX research diary template built on `ctexart`, combining smooth Chinese writing with international academic typography and auto-generated TOC. | `LaTeX` `TeX` |
-| **[CVBlog](https://github.com/QTH1225/CVBlog)**<br>![Stars](https://img.shields.io/github/stars/QTH1225/CVBlog?style=flat-square&color=f59e0b) | Zero-framework static personal blog & résumé homepage with direct Markdown editing, bundled Charter fonts, build-time KaTeX math rendering, and clean print/mobile layouts. | `Node.js` `JavaScript` · [Live Demo](https://my-cvblog.netlify.app/) |
+| **[LaTeX-in-ICM-MCM](https://github.com/QTH1225/LaTeX-in-ICM-MCM)** <br> ![Stars](https://img.shields.io/github/stars/QTH1225/LaTeX-in-ICM-MCM?style=flat-square&color=f59e0b) <br> ![Downloads](https://img.shields.io/github/downloads/QTH1225/LaTeX-in-ICM-MCM/total?style=flat-square&color=2ea44f) | Comprehensive, contest-ready LaTeX template for MCM/ICM based on EasyMCM, featuring Python/MATLAB code boxes, AI report templates, memos, and curated modeling resources. | `LaTeX` `TeX` |
+| **[WordGit](https://github.com/QTH1225/WordGit)** <br> ![Stars](https://img.shields.io/github/stars/QTH1225/WordGit?style=flat-square&color=f59e0b) <br> ![Downloads](https://img.shields.io/github/downloads/QTH1225/WordGit/total?style=flat-square&color=2ea44f) | *"Git your Word"* — Desktop add-in for Microsoft Word and WPS Writer bringing Git version control, visual commit graphs, tracked-changes review merging, and GitHub/Gitee sync to `.docx` manuscripts. | `AI-assisted` `C#` · [Docs](https://qth1225.github.io/WordGit/) |
+| **[Research-guide](https://github.com/QTH1225/Research-guide)** <br> ![Stars](https://img.shields.io/github/stars/QTH1225/Research-guide?style=flat-square&color=f59e0b) <br> [![Site Views](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fevents.vercount.one%2Fapi%2Fv2%2Flog%3Furl%3Dhttps%3A%2F%2Fresearch-guide.cn%2F&query=%24.data.site_pv&label=views&color=2ea44f&style=flat-square)](https://research-guide.cn/) <br> [![Site Visitors](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fevents.vercount.one%2Fapi%2Fv2%2Flog%3Furl%3Dhttps%3A%2F%2Fresearch-guide.cn%2F&query=%24.data.site_uv&label=visitors&color=0f766e&style=flat-square)](https://research-guide.cn/) | Staged Chinese research onboarding handbook (6 stages, 35 chapters) for undergrads & new grad students covering WSL2/Linux, Git/Docker, Zotero/Obsidian, LaTeX/Typst/Word, paper writing & plotting. | `VitePress` `TypeScript` · [Read Online](https://research-guide.cn/) |
+| **[Research-Diary-Template](https://github.com/QTH1225/Research-Diary-Template)** <br> ![Stars](https://img.shields.io/github/stars/QTH1225/Research-Diary-Template?style=flat-square&color=f59e0b) | Year/Month/Week structured LaTeX research diary template built on `ctexart`, combining smooth Chinese writing with international academic typography and auto-generated TOC. | `LaTeX` `TeX` |
+| **[CVBlog](https://github.com/QTH1225/CVBlog)** <br> ![Stars](https://img.shields.io/github/stars/QTH1225/CVBlog?style=flat-square&color=f59e0b) <br> ![Downloads](https://img.shields.io/github/downloads/QTH1225/CVBlog/total?style=flat-square&color=2ea44f) | Zero-framework static personal blog & résumé homepage with direct Markdown editing, bundled Charter fonts, build-time KaTeX math rendering, and clean print/mobile layouts. | `Node.js` `JavaScript` · [Live Demo](https://my-cvblog.netlify.app/) |
 
 
 
@@ -41,8 +45,6 @@ Hi, I'm **Yana** — a Master's student in **Structural Engineering** at **China
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" alt="LaTeX" />
