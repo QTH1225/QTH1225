@@ -68,11 +68,11 @@ Hi, I'm **Yana** — a Master's student in **Structural Engineering** at **China
 Notes on engineering, research workflows, and open-source tools at [tianhao.blog](https://tianhao.blog):
 
 <!-- BLOG-POST-LIST:START -->
+- [开源项目|WordTeX](https://tianhao.blog/01code/github-wordtex)
 - [开源项目|CVBlog](https://tianhao.blog/01code/github-cvblog)
 - [开源项目|研究日记 LaTeX 模板](https://tianhao.blog/01code/github-research-diary-template)
 - [开源项目|WordGit](https://tianhao.blog/01code/github-wordgit)
 - [建筑图绘制笔记](https://tianhao.blog/02research/drawing-notes)
-- [剪力墙布置要求](https://tianhao.blog/02research/shear-wall-layout)
 <!-- BLOG-POST-LIST:END -->
 
 
