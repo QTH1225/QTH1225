@@ -5,7 +5,6 @@
 <p>
   <a href="https://github.com/QTH1225"><img src="https://img.shields.io/badge/GitHub-QTH1225-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://tianhao.blog"><img src="https://img.shields.io/badge/Blog-tianhao.blog-0088CC?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Blog" /></a>
-  <a href="https://qth1225.github.io/"><img src="https://img.shields.io/badge/Homepage-Academic-2F81F7?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Homepage" /></a>
   <a href="https://space.bilibili.com/164624905"><img src="https://img.shields.io/badge/Bilibili-%E9%93%9C%E4%B8%93%E6%B5%A9%E6%B5%A9-FB7299?style=for-the-badge&logo=bilibili&logoColor=white" alt="Bilibili" /></a>
   <a href="mailto:1340356343@qq.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
